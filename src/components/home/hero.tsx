@@ -10,11 +10,11 @@ export function HomeHero() {
         <div className="grid items-center gap-x-14 gap-y-10 lg:grid-cols-[1.05fr_1fr]">
           <div>
             <h1 className="h-hero">
-              <RiseText text={`Fenster, Treppenhäuser und Büros in ${site.address.city}.`} />
+              <RiseText text={`Gebäudereinigung in ${site.address.city}.`} />
             </h1>
             <p className="load-fade lead mt-6 max-w-[31rem]" style={{ "--delay": "200ms" } as React.CSSProperties}>
-              Wir reinigen nach festem Plan, und Ihr Ansprechpartner bleibt derselbe: {site.owner}. Seit über 10 Jahren
-              im Lausitzer Seenland.
+              Wir reinigen Fenster, Treppenhäuser und Büros nach festem Plan, und Ihr Ansprechpartner bleibt derselbe:{" "}
+              {site.owner}. Seit über 10 Jahren im Lausitzer Seenland.
             </p>
             <div className="load-fade mt-8 flex flex-wrap gap-3" style={{ "--delay": "300ms" } as React.CSSProperties}>
               <Link href="/kontakt" className="btn-primary">

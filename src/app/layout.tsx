@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { JsonLd } from "@/components/json-ld";
 import { RevealObserver } from "@/components/reveal-observer";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -10,7 +11,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Großräschen & Lausitzer Seenland`,
+    default: site.homeTitle,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "de_DE",
     siteName: site.name,
-    title: `${site.name} | Großräschen & Lausitzer Seenland`,
+    title: site.homeTitle,
     description: site.description,
     url: "/",
     images: [
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} | Großräschen & Lausitzer Seenland`,
+    title: site.homeTitle,
     description: site.description,
     images: ["/og-image.jpg"],
   },
@@ -45,8 +46,16 @@ export const viewport: Viewport = {
   themeColor: "#FFFFFF",
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
+const website = {
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  name: site.name,
+  url: `${site.url}/`,
+  inLanguage: "de-DE",
+  publisher: { "@id": `${site.url}/#unternehmen` },
+};
+
+const business = {
   "@type": "LocalBusiness",
   "@id": `${site.url}/#unternehmen`,
   name: site.name,
@@ -102,7 +111,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <main id="inhalt">{children}</main>
         <SiteFooter />
         <RevealObserver />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <JsonLd data={{ "@graph": [website, business] }} />
       </body>
     </html>
   );

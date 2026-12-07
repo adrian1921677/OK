@@ -13,7 +13,9 @@ export const site = {
   displayDomain: "gebäudereinigung-grossräschen.de",
   tagline: "Gebäudereinigung im Lausitzer Seenland",
   description:
-    "Gebäudereinigung Kienle aus Großräschen: streifenfreie Fenster-, Treppenhaus- und Büroreinigung für Hausverwaltungen und Unternehmen im Lausitzer Seenland.",
+    "Gebäudereinigung Kienle aus Großräschen: Fenster-, Treppenhaus- und Büroreinigung für Hausverwaltungen und Unternehmen im Lausitzer Seenland. Angebot in 24 Stunden.",
+  /** Seitentitel der Startseite, zugleich Vorgabe für Seiten ohne eigenen Titel */
+  homeTitle: "Gebäudereinigung Kienle in Großräschen | Fenster, Treppenhaus, Büro",
   address: {
     street: "Seestraße 7",
     postalCode: "01983",

@@ -4,9 +4,9 @@ import { PageHero } from "@/components/page-hero";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Kontakt",
+  title: "Kontakt und Angebot in Großräschen",
   description:
-    "Kontakt zur Gebäudereinigung Kienle in Großräschen: Telefon 0172 2664403, E-Mail oliver.kienle@yahoo.de, Seestraße 7.",
+    "Gebäudereinigung in Großräschen anfragen: Telefon und WhatsApp 0172 2664403, E-Mail oder Formular. Kostenloses Angebot innerhalb von 24 Stunden.",
   path: "/kontakt",
 });
 
@@ -22,6 +22,7 @@ export default function KontaktPage() {
     <>
       <PageHero
         label="Kontakt"
+        path="/kontakt"
         title="Sprechen wir über Ihr Objekt."
         lead="Telefon, WhatsApp, E-Mail oder Formular – Ihr Angebot erhalten Sie innerhalb von 24 Stunden, kostenlos und unverbindlich."
       />

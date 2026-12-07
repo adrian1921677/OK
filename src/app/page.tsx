@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: `${site.name} | Großräschen & Lausitzer Seenland`,
+  title: site.homeTitle,
   description: site.description,
   path: "/",
   absoluteTitle: true,

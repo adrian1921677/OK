@@ -5,10 +5,11 @@ import { pageMetadata } from "@/lib/metadata";
 import { clients, services } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Leistungen",
+  title: "Fenster-, Treppenhaus- und Büroreinigung | Kienle, Großräschen",
   description:
-    "Fensterreinigung, Treppenhausreinigung und Büroreinigung der Gebäudereinigung Kienle in Großräschen und im Lausitzer Seenland.",
+    "Fensterreinigung innen und außen, Treppenhausreinigung auf allen Etagen und Büroreinigung für Büros und Praxen in Großräschen und im Lausitzer Seenland.",
   path: "/leistungen",
+  absoluteTitle: true,
 });
 
 export default function LeistungenPage() {
@@ -16,8 +17,9 @@ export default function LeistungenPage() {
     <>
       <PageHero
         label="Leistungen"
-        title="Fenster, Treppenhäuser, Büros."
-        lead="Drei Leistungen für Hausverwaltungen, Wohnungsgesellschaften, Büros und Praxen. Umfang und Rhythmus stimmen wir mit Ihnen ab und halten beides im Angebot fest."
+        path="/leistungen"
+        title="Fenster-, Treppenhaus- und Büroreinigung."
+        lead="Für Hausverwaltungen, Wohnungsgesellschaften, Büros und Praxen in Großräschen und im Lausitzer Seenland. Umfang und Rhythmus stimmen wir mit Ihnen ab und halten beides im Angebot fest."
       />
 
       <div className="container-site">

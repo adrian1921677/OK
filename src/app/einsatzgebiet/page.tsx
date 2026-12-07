@@ -1,17 +1,18 @@
+import Link from "next/link";
+import { Fragment } from "react";
 import { AreaMap } from "@/components/area-map";
 import { CtaPanel } from "@/components/cta-panel";
 import { PageHero } from "@/components/page-hero";
 import { pageMetadata } from "@/lib/metadata";
-import { serviceArea, site } from "@/lib/site";
+import { serviceArea, services, site } from "@/lib/site";
 
 const others = serviceArea.towns.filter((town) => town.km > 0);
 
 export const metadata = pageMetadata({
-  title: "Einsatzgebiet",
-  description: `Einsatzgebiet der Gebäudereinigung Kienle: ${serviceArea.base}, ${others
-    .slice(0, 4)
+  title: "Einsatzgebiet Großräschen und Umgebung",
+  description: `Fenster-, Treppenhaus- und Büroreinigung in ${serviceArea.base} und Umgebung: ${others
     .map((town) => town.name)
-    .join(", ")} und das ${serviceArea.region}.`,
+    .join(", ")}.`,
   path: "/einsatzgebiet",
 });
 
@@ -20,7 +21,8 @@ export default function EinsatzgebietPage() {
     <>
       <PageHero
         label="Einsatzgebiet"
-        title="Aus Großräschen in die Region."
+        path="/einsatzgebiet"
+        title="Gebäudereinigung in Großräschen und Umgebung."
         lead={`Kurze Wege im ${serviceArea.region} – verlässliche Termine für Ihre Objekte.`}
       />
 
@@ -30,6 +32,18 @@ export default function EinsatzgebietPage() {
             <p className="max-w-[34rem] text-muted">
               Ausgangspunkt ist {site.address.city}. Von dort aus betreuen wir Objekte in den umliegenden Orten – für
               Hausverwaltungen und Unternehmen mit Bedarf an planbarer Reinigung.
+            </p>
+            <p className="mt-4 max-w-[34rem] text-muted">
+              Wir übernehmen dort{" "}
+              {services.map((service, index) => (
+                <Fragment key={service.slug}>
+                  {index === 0 ? "" : index === services.length - 1 ? " und " : ", "}
+                  <Link href={`/leistungen#${service.slug}`} className="text-link-accent">
+                    {service.title}
+                  </Link>
+                </Fragment>
+              ))}
+              .
             </p>
             <table className="mt-7 w-full max-w-[30rem] text-left">
               <caption className="sr-only">Orte im Einsatzgebiet mit Entfernung ab Großräschen</caption>

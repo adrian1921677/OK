@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Über uns",
+  title: "Über uns: Oliver Kienle aus Großräschen",
   description:
     "Gebäudereinigung Kienle aus Großräschen: inhabergeführt von Oliver Kienle, seit über zehn Jahren Partner für gepflegte Gebäude im Lausitzer Seenland.",
   path: "/ueber-uns",
@@ -31,8 +31,9 @@ export default function UeberUnsPage() {
     <>
       <PageHero
         label="Über uns"
-        title="Inhabergeführt. Regional verwurzelt."
-        lead="Gebäudereinigung aus Großräschen, seit über 10 Jahren. Ihr Ansprechpartner ist der Inhaber selbst."
+        path="/ueber-uns"
+        title="Inhabergeführte Gebäudereinigung aus Großräschen."
+        lead="Seit über 10 Jahren im Lausitzer Seenland. Ihr Ansprechpartner ist der Inhaber selbst."
       />
 
       <section className="pb-14 lg:pb-20">
