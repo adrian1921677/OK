@@ -1,5 +1,4 @@
 import { PageHero } from "@/components/page-hero";
-import { Placeholder } from "@/components/placeholder";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
 
@@ -12,11 +11,10 @@ export const metadata = pageMetadata({
 
 /*
  * Grundlage ist die Datenschutzerklärung der bisherigen Website
- * (Stand 15. Juli 2025, abgerufen am 13.11.2026). Übernommen sind nur die
- * Abschnitte, die unabhängig von der Technik der alten Website gelten.
- * Abschnitte, die sich auf WordPress, das Kontaktformular, Cookies und die
- * Schriftart der alten Website bezogen, sind als Platzhalter markiert und
- * müssen rechtlich neu gefasst werden. Keine eigenen Formulierungen.
+ * (Stand 15. Juli 2025, abgerufen am 07.12.2026). Aufbau und Text sind
+ * übernommen; geändert sind nur Angaben, die technisch nicht mehr stimmten:
+ * Hosting (Vercel), Formular per E-Mail-Programm, WhatsApp, keine Cookies,
+ * Schriftarten und Bildquellen. Rechtliche Prüfung steht noch aus.
  */
 export default function DatenschutzPage() {
   return (
@@ -26,11 +24,7 @@ export default function DatenschutzPage() {
       <section className="bg-paper">
         <div className="container-site border-t border-line pt-10 pb-14 lg:pb-20">
           <div className="prose-legal max-w-3xl">
-            <Placeholder>
-              Diese Datenschutzerklärung stammt von der bisherigen Website (Stand 15. Juli 2025) und ist noch nicht an
-              die neue Website angepasst. Vor dem Livegang muss sie rechtlich geprüft und ergänzt werden. Die
-              betroffenen Abschnitte sind unten markiert.
-            </Placeholder>
+            <p>Stand: 7. Dezember 2026</p>
 
             <h2>1. Verantwortlicher</h2>
             <address>
@@ -53,39 +47,104 @@ export default function DatenschutzPage() {
               ausschließlich im Einklang mit der Datenschutz-Grundverordnung (DSGVO) und dem Bundesdatenschutzgesetz
               (BDSG-neu).
             </p>
+            <ul>
+              <li>Weitergabe personenbezogener Daten nur, soweit in dieser Erklärung beschrieben</li>
+              <li>SSL-Verschlüsselung aktiv</li>
+              <li>Keine Registrierung erforderlich</li>
+              <li>Datenverarbeitung erfolgt ausschließlich zweckgebunden</li>
+            </ul>
 
             <h2>3. Erhebung personenbezogener Daten</h2>
             <h3>a) Beim Besuch der Website</h3>
-            <Placeholder>
-              Hosting und Server-Logfiles. Der bisherige Text beschrieb den alten Webserver (Löschung der Logdaten nach
-              7 Tagen). Die neue Website wird bei Vercel gehostet; Anbieter, Serverstandort, Rechtsgrundlage,
-              Speicherdauer und Auftragsverarbeitung müssen hier neu beschrieben werden.
-            </Placeholder>
+            <p>
+              Beim Aufruf unserer Website werden automatisch folgende Informationen durch den Webserver erfasst und
+              temporär in sogenannten Server-Logfiles gespeichert:
+            </p>
+            <ul>
+              <li>IP-Adresse des anfragenden Endgeräts</li>
+              <li>Datum und Uhrzeit des Zugriffs</li>
+              <li>Angeforderte Seiten/Dateien (URL)</li>
+              <li>Browsertyp und -version</li>
+              <li>Betriebssystem</li>
+              <li>Referrer-URL (verweisende Website)</li>
+            </ul>
+            <p>
+              Zweck der Verarbeitung: Sicherstellung der Systemstabilität, technischer Sicherheit und Optimierung der
+              Website
+            </p>
+            <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse)</p>
+            <p>
+              Hosting: Die Website wird bei Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, USA, gehostet.
+              Dabei können die genannten Daten in die USA übermittelt werden. Vercel ist nach eigenen Angaben unter dem
+              EU-U.S. Data Privacy Framework zertifiziert. Weitere Informationen:{" "}
+              <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">
+                https://vercel.com/legal/privacy-notice
+              </a>
+            </p>
+            <p>
+              Speicherdauer: Die Server-Logdaten werden nur so lange gespeichert, wie es für die genannten Zwecke
+              erforderlich ist.
+            </p>
 
-            <h3>b) Kontaktaufnahme per Telefon, E-Mail und WhatsApp</h3>
-            <Placeholder>
-              Der bisherige Text beschrieb ein Kontaktformular (MetForm), das es auf der neuen Website nicht mehr gibt.
-              Stattdessen ist die Verarbeitung bei Kontakt per Telefon, E-Mail und WhatsApp (Anbieter, Rechtsgrundlage,
-              Speicherdauer) zu beschreiben.
-            </Placeholder>
+            <h3>b) Kontaktformular</h3>
+            <p>Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir folgende Angaben:</p>
+            <ul>
+              <li>Name</li>
+              <li>E-Mail-Adresse</li>
+              <li>Telefonnummer (optional)</li>
+              <li>Ihre Nachricht</li>
+            </ul>
+            <p>
+              Das Formular öffnet Ihr eigenes E-Mail-Programm mit einer vorbereiteten Nachricht. Ihre Angaben werden
+              nicht auf der Website gespeichert. Sie erreichen uns erst, wenn Sie die E-Mail selbst absenden.
+            </p>
+            <p>Zweck: Bearbeitung Ihrer Anfrage und ggf. Vorbereitung eines Angebots</p>
+            <p>Rechtsgrundlage:</p>
+            <ul>
+              <li>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)</li>
+              <li>Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen)</li>
+            </ul>
+            <p>Hinweis: Die übermittelten Daten werden nach Zweckerfüllung oder auf Anfrage gelöscht.</p>
+            <p>Widerruf: Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen.</p>
+            <p>
+              Hinweis zur Einwilligung: Vor dem Absenden des Formulars bestätigen Sie eine Checkbox mit folgendem Text:
+              „Ich habe die Datenschutzerklärung gelesen und willige in die Verarbeitung meiner Angaben zur Bearbeitung
+              der Anfrage ein.“
+            </p>
+
+            <h3>c) Kontakt per Telefon, E-Mail und WhatsApp</h3>
+            <p>
+              Wenn Sie uns anrufen oder uns per E-Mail oder WhatsApp schreiben, verarbeiten wir Ihre Kontaktdaten und den
+              Inhalt Ihrer Anfrage zu denselben Zwecken (Art. 6 Abs. 1 lit. b DSGVO). Unser E-Mail-Postfach wird bei
+              Yahoo geführt.
+            </p>
+            <p>
+              Der WhatsApp-Link auf dieser Website ist ein einfacher Link. Erst wenn Sie ihn anklicken, werden Daten an
+              WhatsApp übertragen. Anbieter für Nutzer in der EU ist die WhatsApp Ireland Limited. Weitere Informationen:{" "}
+              <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener noreferrer">
+                https://www.whatsapp.com/legal/privacy-policy-eea
+              </a>
+            </p>
 
             <h2>4. Verwendung von Cookies</h2>
-            <Placeholder>
-              Die neue Website setzt keine Cookies und verwendet kein Tracking. Der bisherige Cookie-Abschnitt passt
-              deshalb nicht mehr und ist neu zu fassen oder zu streichen.
-            </Placeholder>
+            <p>Unsere Website verwendet keine Cookies und keine Analyse- oder Tracking-Dienste.</p>
 
             <h2>5. Schriftarten (Fonts)</h2>
-            <Placeholder>
-              Der bisherige Text nannte die Schriftart „Montserrat“. Die neue Website verwendet „Manrope“, lokal vom
-              eigenen Server ausgeliefert, ohne Verbindung zu Google Fonts. Der Abschnitt ist entsprechend anzupassen.
-            </Placeholder>
+            <p>
+              Wir verwenden die Schriftarten „Inter“, „Instrument Serif“ und „Great Vibes“ zur Gestaltung unserer
+              Website.
+            </p>
+            <p>
+              Lokal eingebunden: Die Schriftarten werden zusammen mit der Website ausgeliefert, sodass keine Verbindung
+              zu Drittanbietern (z. B. Google Fonts) hergestellt wird.
+            </p>
+            <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer einheitlichen Darstellung)</p>
 
             <h2>6. Bildquellen</h2>
-            <p>Die auf dieser Website verwendeten Bilder stammen ausschließlich von:</p>
+            <p>Auf dieser Website verwenden wir unter anderem Bilder von:</p>
             <ul>
-              <li>pixabay.com (frei verwendbar, keine Namensnennung erforderlich)</li>
-              <li>KI-generiert über ChatGPT (zur freien Nutzung)</li>
+              <li>unsplash.com (Unsplash-Lizenz)</li>
+              <li>pexels.com (Pexels-Lizenz)</li>
             </ul>
 
             <h2>7. Speicherdauer</h2>

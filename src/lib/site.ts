@@ -37,7 +37,6 @@ export const site = {
   },
   taxNumber: "057/238/08288",
   taxOffice: "Finanzamt Senftenberg",
-  showPlaceholders: true,
 } as const;
 
 export const navigation = [
