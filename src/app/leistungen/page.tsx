@@ -40,16 +40,19 @@ export default function LeistungenPage() {
             key={service.slug}
             id={service.slug}
             aria-labelledby={`${service.slug}-titel`}
-            className="grid items-center gap-x-14 gap-y-7 lg:grid-cols-2"
+            className={`grid items-center gap-x-14 gap-y-7 ${
+              index % 2 === 1 ? "lg:grid-cols-[1fr_0.8fr]" : "lg:grid-cols-[0.8fr_1fr]"
+            }`}
           >
-            <div className={`media aspect-[4/3] ${index % 2 === 1 ? "lg:order-2" : ""}`} data-reveal-image>
+            <div className={`media aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] ${index % 2 === 1 ? "lg:order-2" : ""}`} data-reveal-image>
               <Picture
                 src={service.image}
                 alt={service.imageAlt}
                 width={1400}
                 height={1050}
-                sizes="(min-width: 1024px) 32rem, 100vw"
+                sizes="(min-width: 1024px) 28rem, 100vw"
                 className="absolute inset-0 block h-full w-full"
+                imgClassName={`h-full w-full object-cover ${service.imagePosition ?? ""}`}
                 priority={index === 0}
               />
             </div>

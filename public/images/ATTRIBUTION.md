@@ -13,6 +13,16 @@ Beispielbilder für Design und Vorschau. Alle Quellen sind frei für kommerziell
 | `strip-treppenhaus` | mingche lee | [https://www.pexels.com/photo/modern-interior-of-a-multi-story-glass-building-28532416/](https://www.pexels.com/photo/modern-interior-of-a-multi-story-glass-building-28532416/) | Pexels License | Helles Glas-Atrium |
 | `strip-buero`, `referenz-buero` | Nastuh Abootalebi | [https://unsplash.com/photos/1497366754035-f200968a6e72](https://unsplash.com/photos/1497366754035-f200968a6e72) | Unsplash License | Heller Büroflur mit Glas |
 
+## Vom Auftraggeber geliefert
+
+Herkunft und Nutzungsrechte sind noch zu bestätigen.
+
+| Datei-Slots | Original (WhatsApp, 16.11.2026) | Verwendung |
+| --- | --- | --- |
+| `fensterreinigung-frau` | `21.32.34.jpeg` | Fensterreinigung (Startseite, Leistungen) |
+| `bueroreinigung-frau` | `21.32.34 (1).jpeg` | Büroreinigung (Startseite, Leistungen) |
+| `ueber-uns-reinigung` | `21.32.33 (3).jpeg` | Über uns (Startseite, Über uns) |
+
 ## Lizenzen (Kurz)
 
 - [Unsplash License](https://unsplash.com/license) – freie Nutzung inkl. kommerziell; Namensnennung erwünscht.

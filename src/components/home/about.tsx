@@ -9,12 +9,13 @@ export function HomeAbout() {
         <div className="panel grid items-center gap-x-12 gap-y-8 p-5 sm:p-8 lg:grid-cols-[0.8fr_1fr] lg:p-10">
           <div className="media aspect-[4/3] lg:aspect-[4/5]" data-reveal-image>
             <Picture
-              src="/images/ueber-uns-raum.jpg"
-              alt="Heller Besprechungsraum mit großen Glasflächen und Tageslicht"
-              width={1200}
-              height={1500}
+              src="/images/ueber-uns-reinigung.jpg"
+              alt="Frau mit grüner Schürze reinigt ein Fenster mit Tuch und Sprühflasche"
+              width={1024}
+              height={1346}
               sizes="(min-width: 1024px) 26rem, 100vw"
               className="absolute inset-0 block h-full w-full"
+              imgClassName="h-full w-full object-cover object-[50%_8%]"
             />
           </div>
 

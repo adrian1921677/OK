@@ -8,9 +8,9 @@ export const site = {
   name: "Gebäudereinigung Kienle",
   shortName: "Kienle",
   owner: "Oliver Kienle",
-  /** Punycode für gebäudereinigung-großräschen.de */
-  url: "https://xn--gebudereinigung-grorschen-ebc2jsa.de",
-  displayDomain: "gebäudereinigung-großräschen.de",
+  /** Punycode für gebäudereinigung-grossräschen.de */
+  url: "https://xn--gebudereinigung-grossrschen-dkct.de",
+  displayDomain: "gebäudereinigung-grossräschen.de",
   tagline: "Gebäudereinigung im Lausitzer Seenland",
   description:
     "Gebäudereinigung Kienle aus Großräschen: streifenfreie Fenster-, Treppenhaus- und Büroreinigung für Hausverwaltungen und Unternehmen im Lausitzer Seenland.",
@@ -59,6 +59,8 @@ export type Service = {
   points: string[];
   image: string;
   imageAlt: string;
+  /** Bildausschnitt (object-position), damit Gesicht und Hände in jedem Format sichtbar bleiben */
+  imagePosition?: string;
 };
 
 export const services: Service[] = [
@@ -71,8 +73,9 @@ export const services: Service[] = [
       "Ob einzelne Fensterfront oder ganzes Objekt: Umfang und Rhythmus stimmen wir mit Ihnen ab und halten sie im Angebot fest.",
     ],
     points: ["Streifenfreie Glasflächen", "Reinigung innen und außen", "Planbare Intervalle"],
-    image: "/images/service-fenster.jpg",
-    imageAlt: "Fensterreinigung mit Abzieher an einer Glasfläche",
+    image: "/images/fensterreinigung-frau.jpg",
+    imageAlt: "Frau mit blauen Handschuhen wischt ein Bürofenster mit Tuch und Sprühflasche",
+    imagePosition: "object-[50%_5%]",
   },
   {
     slug: "treppenhausreinigung",
@@ -95,8 +98,9 @@ export const services: Service[] = [
       "Unsere Einsätze passen sich Ihrem Betrieb an und halten eine konstante Qualität.",
     ],
     points: ["Büros und Praxen", "Flexible Einsatzzeiten", "Konstante Qualität"],
-    image: "/images/service-buero.jpg",
-    imageAlt: "Heller Büroraum mit Glaswänden",
+    image: "/images/bueroreinigung-frau.jpg",
+    imageAlt: "Frau mit grüner Schürze wischt einen Schreibtisch im Büro ab",
+    imagePosition: "object-[50%_10%]",
   },
 ];
 

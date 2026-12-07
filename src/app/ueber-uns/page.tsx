@@ -40,12 +40,13 @@ export default function UeberUnsPage() {
           <div className="relative">
             <div className="media aspect-[4/3] lg:aspect-[4/5]" data-reveal-image="in">
               <Picture
-                src="/images/ueber-uns-raum.jpg"
-                alt="Heller Besprechungsraum mit großen Glasflächen und Tageslicht"
-                width={1200}
-                height={1500}
+                src="/images/ueber-uns-reinigung.jpg"
+                alt="Frau mit grüner Schürze reinigt ein Fenster mit Tuch und Sprühflasche"
+                width={1024}
+                height={1346}
                 sizes="(min-width: 1024px) 30rem, 100vw"
                 className="absolute inset-0 block h-full w-full"
+                imgClassName="h-full w-full object-cover object-[50%_8%]"
                 priority
               />
             </div>

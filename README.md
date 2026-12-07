@@ -42,4 +42,4 @@ node scripts/generate-glass-placeholders.mjs
 
 ## Deployment
 
-Repository: `https://github.com/adrian1921677/OK.git` — Push auf `main` deployt automatisch über Vercel (Projekt `ok`). Domain `gebäudereinigung-großräschen.de`. Keine Umgebungsvariablen nötig. Alte URL `/startseite` wird dauerhaft auf `/` weitergeleitet.
+Repository: `https://github.com/adrian1921677/OK.git` — Push auf `main` deployt automatisch über Vercel (Projekt `ok`). Domain `gebäudereinigung-grossräschen.de`. Keine Umgebungsvariablen nötig. Alte URL `/startseite` wird dauerhaft auf `/` weitergeleitet.

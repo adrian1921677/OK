@@ -25,8 +25,8 @@ export function HomeServices() {
           </p>
         </div>
 
-        <div className="mt-10 grid items-stretch gap-x-12 gap-y-8 lg:mt-12 lg:grid-cols-[1fr_1.05fr]">
-          <div className="media order-first aspect-[4/3] lg:order-last lg:aspect-auto lg:min-h-[26rem]" data-reveal-image>
+        <div className="mt-10 grid items-center gap-x-14 gap-y-8 lg:mt-12 lg:grid-cols-[1.2fr_1fr]">
+          <div className="media order-first aspect-square sm:aspect-[5/4] lg:order-last lg:aspect-[5/6]" data-reveal-image>
             {services.map((service, index) => (
               <div
                 key={service.slug}
@@ -40,8 +40,9 @@ export function HomeServices() {
                   alt={service.imageAlt}
                   width={1400}
                   height={1050}
-                  sizes="(min-width: 1024px) 34rem, 100vw"
+                  sizes="(min-width: 1024px) 29rem, 100vw"
                   className="absolute inset-0 block h-full w-full"
+                  imgClassName={`h-full w-full object-cover ${service.imagePosition ?? ""}`}
                 />
               </div>
             ))}
