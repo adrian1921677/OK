@@ -22,6 +22,7 @@ Herkunft und Nutzungsrechte sind noch zu bestätigen.
 | `fensterreinigung-frau` | `21.32.34.jpeg` | Fensterreinigung (Startseite, Leistungen) |
 | `bueroreinigung-frau` | `21.32.34 (1).jpeg` | Büroreinigung (Startseite, Leistungen) |
 | `ueber-uns-reinigung` | `21.32.33 (3).jpeg` | Über uns (Startseite, Über uns) |
+| `wipe-dreckig`, `wipe-sauber` | `buero-dreckig.webp`, `buero-sauber.webp` (Chat, 08.12.2026) | Wisch-Effekt im Hero der Startseite |
 
 ## Lizenzen (Kurz)
 
@@ -31,3 +32,5 @@ Herkunft und Nutzungsrechte sind noch zu bestätigen.
 ## Technik
 
 Export: `node scripts/import-sample-photos.mjs` (JPG + WebP + AVIF, passende Zuschnitte). Wipe-/Vorher-Varianten aus dem Klar-Motiv per starkem Fog (Blur + weißer Schleier ~60 %) abgeleitet, damit Clip-Path-Wipes deckungsgleich bleiben.
+
+Hero-Wisch (`wipe-sauber`, `wipe-dreckig`): `node scripts/make-hero-wipe.mjs`.
